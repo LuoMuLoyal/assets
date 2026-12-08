@@ -1,0 +1,96 @@
+<mxfile host="Electron" agent="Luminous">
+  <diagram id="我的表面与编辑入口" name="我的表面与编辑入口">
+    <mxGraphModel dx="1736" dy="1039" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="z0" parent="1" style="rounded=0;dashed=1;dashPattern=12 8;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=2;html=1;align=left;verticalAlign=top;spacingLeft=24;spacingTop=14;fontSize=16;fontStyle=1;fontColor=#475569;" value="我的表面 · 7 个组件" vertex="1">
+          <mxGeometry height="548" width="436" x="189" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="m4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=3;endArrow=classic;exitX=0.998;exitY=0.194;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" x="-0.03" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="355.3" />
+              <mxPoint x="760" y="198" />
+            </Array>
+            <mxPoint x="589.16" y="370" as="sourcePoint" />
+            <mxPoint x="889" y="198" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=3;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="370" />
+              <mxPoint x="820" y="378" />
+            </Array>
+            <mxPoint x="589.16" y="370" as="sourcePoint" />
+            <mxPoint x="889" y="378" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=3;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="438" />
+            </Array>
+            <mxPoint x="589.16" y="438" as="sourcePoint" />
+            <mxPoint x="960" y="488" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=3;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="574" />
+            </Array>
+            <mxPoint x="589.16" y="574" as="sourcePoint" />
+            <mxPoint x="960" y="623" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#B91C1C;strokeWidth=3;fontColor=#B91C1C;" value="&lt;b style=&#39;font-size:17px&#39;&gt;同步失败横幅&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="366.16" x="223" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=3;fontColor=#1E3A8A;" value="&lt;b style=&#39;font-size:17px&#39;&gt;账号卡（头像 · 昵称 · 档案完整度）&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="366.16" x="223" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFEDD5;strokeColor=#EA580C;strokeWidth=3;fontColor=#C2410C;" value="&lt;b style=&#39;font-size:17px&#39;&gt;档案提醒&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="366.16" x="223" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=4;fontColor=#334155;" value="&lt;b style=&#39;font-size:17px&#39;&gt;档案摘要&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="366.16" x="223" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;strokeWidth=3;fontColor=#5B21B6;" value="&lt;b style=&#39;font-size:17px&#39;&gt;AI 隐私与数据导出&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="366.16" x="223" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="m6" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=3;fontColor=#0F766E;" value="&lt;b style=&#39;font-size:17px&#39;&gt;提醒设置&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="366.16" x="223" y="481" as="geometry" />
+        </mxCell>
+        <mxCell id="m7" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#475569;strokeWidth=3;fontColor=#334155;" value="&lt;b style=&#39;font-size:17px&#39;&gt;账号安全&lt;/b&gt;" vertex="1">
+          <mxGeometry height="48" width="366.16" x="223" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=26;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=4;fontColor=#1E3A8A;" value="&lt;b style=&#39;font-size:18px&#39;&gt;个人信息页（单字段编辑）&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="342.24" x="814" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=26;whiteSpace=wrap;html=1;fillColor=#FFEDD5;strokeColor=#EA580C;strokeWidth=4;fontColor=#C2410C;" value="&lt;b style=&#39;font-size:17px&#39;&gt;过敏 / 病史 / 当前用药编辑页&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="342.24" x="814" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;strokeWidth=3;fontColor=#5B21B6;" value="&lt;b style=&#39;font-size:18px&#39;&gt;设置：导出与隐私&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="342.24" x="814" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#475569;strokeWidth=3;fontColor=#334155;" value="&lt;b style=&#39;font-size:18px&#39;&gt;账号安全中心&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="342.24" x="814" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="e0l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#1D4ED8;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#1D4ED8&#39;&gt;基础信息走这里&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="111" x="703" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="e1l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#EA580C;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#EA580C&#39;&gt;点行看列表 / 再进编辑&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="161.18" x="630" y="361" as="geometry" />
+        </mxCell>
+        <mxCell id="e2l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#7C3AED;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#7C3AED&#39;&gt;导出与开关&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="85" x="712.5" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="e3l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#475569&#39;&gt;会话与远程下线&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="111" x="699.5" y="560" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

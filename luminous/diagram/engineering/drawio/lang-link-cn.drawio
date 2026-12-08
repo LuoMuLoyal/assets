@@ -1,0 +1,280 @@
+<mxfile host="Electron" agent="Luminous">
+  <diagram id="中文侧链路" name="中文说明书灌入链路">
+    <mxGraphModel dx="1557" dy="1046" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s0" parent="1" style="rounded=1;arcSize=12;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.4;fontColor=#1E3A8A;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;① 源数据&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sa0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="138" as="sourcePoint" />
+            <mxPoint x="190" y="178" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c0_0" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="560" x="370" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c0_0_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;说明书原文 · 阿司匹林片&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;通用名：阿司匹林片 · 类别：化学药品&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;【适应症】用于普通感冒或流行性感冒引起的发&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;热，也用于缓解轻至中度疼痛如头痛、关节痛…&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="560" x="370" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c0_1" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="600" x="955" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c0_1_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;【禁忌】&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;1.孕妇、哺乳期妇女禁用。&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;2.哮喘、鼻息肉综合征、对阿司匹林和其他解&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;热镇痛药过敏者禁用。&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="600" x="955" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;arcSize=12;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.4;fontColor=#1E3A8A;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;② 切片&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="sa1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="280" as="sourcePoint" />
+            <mxPoint x="190" y="298" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c1_0" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="90" width="380" x="370" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_0_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;chunk_01&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;【适应症】用于普通感冒或&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;流行性感冒引起的发热…&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="380" x="370" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_1" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="90" width="380" x="775" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_1_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;chunk_02&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;【禁忌】1.孕妇、哺乳期&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;妇女禁用。2.哮喘、鼻息肉…&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="380" x="775" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_2" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="90" width="380" x="1180" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="c1_2_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;chunk_03&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;【药理毒理】本品能抑制&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;前列腺素合成，具有解热…&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="380" x="1180" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;arcSize=12;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.4;fontColor=#1E3A8A;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;③ 抽取&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="sa2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="400" as="sourcePoint" />
+            <mxPoint x="190" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c2_0" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="580" x="370" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_0_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;entity · 43 条 / 10 类&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;阿司匹林片 | Drug&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;发热 | Disease&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;孕妇 | Population&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="580" x="370" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_1" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="580" x="975" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="c2_1_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;relation · 42 条&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;阿司匹林片 —适应症→ 发热&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;阿司匹林片 —禁用人群→ 孕妇&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;每条关系带 source_quote&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="580" x="975" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;arcSize=12;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.4;fontColor=#1E3A8A;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;④ 合并&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="sa3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="542" as="sourcePoint" />
+            <mxPoint x="190" y="582" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d3_0" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;opacity=88;" value="" vertex="1">
+          <mxGeometry height="74" width="180" x="370" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="d3_0_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;阿司匹林片&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px;color:#64748B&#39;&gt;chunk_01&lt;/span&gt;" vertex="1">
+          <mxGeometry height="74" width="180" x="370" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="d3_1" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;opacity=88;" value="" vertex="1">
+          <mxGeometry height="74" width="180" x="570" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="d3_1_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;阿司匹林片&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px;color:#64748B&#39;&gt;chunk_02&lt;/span&gt;" vertex="1">
+          <mxGeometry height="74" width="180" x="570" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="mb1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.8;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="538" />
+              <mxPoint x="660" y="538" />
+            </Array>
+            <mxPoint x="460" y="524" as="sourcePoint" />
+            <mxPoint x="660" y="524" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mb2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.8;endArrow=classic;entryX=-0.007;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="c3_0_t" value="">
+          <mxGeometry relative="1" x="-0.1095" as="geometry">
+            <Array as="points">
+              <mxPoint x="769" y="538" />
+              <mxPoint x="769" y="499" />
+            </Array>
+            <mxPoint x="639" y="538" as="sourcePoint" />
+            <mxPoint x="775" y="499" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c3_0" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="340" x="800" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_0_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;合并后 · 1 个节点&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;阿司匹林片 · Drug&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;description 合并&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;source_chunk × 2 · 权重 2&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="340" x="800" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_1" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="90" width="390" x="1160" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="c3_1_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;判重规则&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;实体：余弦相似度 ≥ 0.95&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;关系：(src, 谓词, tgt)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="390" x="1160" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;arcSize=12;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.4;fontColor=#1E3A8A;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="s4_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;⑤ 嵌入&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="sa4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="684" as="sourcePoint" />
+            <mxPoint x="190" y="724" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c4_0" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="380" x="370" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_0_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;实体向量&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;阿司匹林片 →&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;[0.021, −0.134, 0.077, …]&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;768 维&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="380" x="370" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_1" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="380" x="775" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_1_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;关系向量&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;阿司匹林片·适应症·发热 →&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;[0.118, 0.042, −0.066, …]&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;768 维&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="380" x="775" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_2" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=top;spacingLeft=13;spacingTop=8;spacingRight=10;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="112" width="380" x="1180" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="c4_2_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px;color:#0F172A&#39;&gt;切片向量&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;chunk_01 →&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;[0.003, 0.291, −0.018, …]&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:17px;color:#1E293B&#39;&gt;768 维&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="380" x="1180" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;arcSize=12;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.4;fontColor=#1E3A8A;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;opacity=88;" value="" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="s5_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;⑥ 入图&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="40" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="ge5_0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="792" />
+              <mxPoint x="620" y="755" />
+            </Array>
+            <mxPoint x="580" y="792" as="sourcePoint" />
+            <mxPoint x="850" y="755" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gl5_0" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#1D4ED8;strokeWidth=1;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:15px;color:#1D4ED8&#39;&gt;适应症&lt;/b&gt;" vertex="1">
+          <mxGeometry height="18" width="64.09" x="757.955" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="ge5_1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="806" />
+              <mxPoint x="650" y="801" />
+            </Array>
+            <mxPoint x="580" y="806" as="sourcePoint" />
+            <mxPoint x="850" y="801" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gl5_1" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#D97706;strokeWidth=1;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:15px;color:#D97706&#39;&gt;禁用人群&lt;/b&gt;" vertex="1">
+          <mxGeometry height="18" width="79.09" x="750.455" y="792" as="geometry" />
+        </mxCell>
+        <mxCell id="ge5_2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#059669;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="820" />
+              <mxPoint x="710" y="847" />
+            </Array>
+            <mxPoint x="580" y="820" as="sourcePoint" />
+            <mxPoint x="850" y="847" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gl5_2" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#059669;strokeWidth=1;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:15px;color:#059669&#39;&gt;药理作用&lt;/b&gt;" vertex="1">
+          <mxGeometry height="18" width="79.09" x="750.455" y="838" as="geometry" />
+        </mxCell>
+        <mxCell id="ge5_3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#E11D48;strokeWidth=1.8;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="834" />
+              <mxPoint x="680" y="893" />
+            </Array>
+            <mxPoint x="580" y="834" as="sourcePoint" />
+            <mxPoint x="850" y="893" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gl5_3" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#E11D48;strokeWidth=1;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:15px;color:#E11D48&#39;&gt;不良反应&lt;/b&gt;" vertex="1">
+          <mxGeometry height="18" width="79.09" x="750.455" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g0_5" parent="1" style="rounded=1;arcSize=10;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.2;fontColor=#1E3A8A;html=1;align=center;verticalAlign=middle;opacity=88;" value="" vertex="1">
+          <mxGeometry height="70" width="190" x="390" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g0_5_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;阿司匹林片&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px&#39;&gt;Drug&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="190" x="390" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g1_5" parent="1" style="rounded=1;arcSize=10;fillColor=#EDE9FE;strokeColor=#7C3AED;strokeWidth=2.2;fontColor=#5B21B6;html=1;align=center;verticalAlign=middle;opacity=88;" value="" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g1_5_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;发热&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px&#39;&gt;Disease&lt;/span&gt;" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g2_5" parent="1" style="rounded=1;arcSize=10;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2.2;fontColor=#C2410C;html=1;align=center;verticalAlign=middle;opacity=88;" value="" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g2_5_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;孕妇&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px&#39;&gt;Population&lt;/span&gt;" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g3_5" parent="1" style="rounded=1;arcSize=10;fillColor=#DCFCE7;strokeColor=#059669;strokeWidth=2.2;fontColor=#065F46;html=1;align=center;verticalAlign=middle;opacity=88;" value="" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g3_5_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;前列腺素&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px&#39;&gt;BodyPart&lt;/span&gt;" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="826" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g4_5" parent="1" style="rounded=1;arcSize=10;fillColor=#FFE4E6;strokeColor=#E11D48;strokeWidth=2.2;fontColor=#BE123C;html=1;align=center;verticalAlign=middle;opacity=88;" value="" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="gn_g4_5_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;胃肠道反应&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px&#39;&gt;AdverseReaction&lt;/span&gt;" vertex="1">
+          <mxGeometry height="42" width="210" x="850" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="st5_0" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=middle;spacingLeft=16;opacity=88;" value="" vertex="1">
+          <mxGeometry height="56" width="460" x="1090" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="st5_0_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;KV 存储&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:14px;color:#334155&#39;&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="56" width="460" x="1090" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="st5_1" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=middle;spacingLeft=16;opacity=88;" value="" vertex="1">
+          <mxGeometry height="56" width="460" x="1090" y="801" as="geometry" />
+        </mxCell>
+        <mxCell id="st5_1_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;Vector 存储&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:14px;color:#334155&#39;&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="56" width="460" x="1090" y="801" as="geometry" />
+        </mxCell>
+        <mxCell id="st5_2" parent="1" style="rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.3;html=1;align=left;verticalAlign=middle;spacingLeft=16;opacity=88;" value="" vertex="1">
+          <mxGeometry height="56" width="460" x="1090" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="st5_2_t" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="&lt;b style=&#39;font-size:22px&#39;&gt;Graph 存储&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:14px;color:#334155&#39;&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="56" width="460" x="1090" y="868" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

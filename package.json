@@ -1,0 +1,13 @@
+{
+  "name": "lucent-assets",
+  "private": true,
+  "type": "module",
+  "description": "Static images referenced by the Luminous and Lucent pages.",
+  "scripts": {
+    "import": "node tool/import-material.mjs",
+    "webp": "node tool/to-webp.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}

@@ -1,0 +1,400 @@
+<mxfile host="Electron" agent="Luminous">
+  <diagram id="D11-数据模型ER" name="Lucent 数据模型（概念 ER）">
+    <mxGraphModel dx="1926" dy="1136" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="r_profile_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="177" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_setting_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="285" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_account_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="393" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_admin_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="501" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_audit_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="609" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_daily_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="69" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_attach_daily" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="附件">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="177" as="sourcePoint" />
+            <mxPoint x="405" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_event_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="285" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_event_daily" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="关联">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="285" as="sourcePoint" />
+            <mxPoint x="405" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_checkin_event" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="签到">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="393" as="sourcePoint" />
+            <mxPoint x="405" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_allergy_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="501" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_condition_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="609" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_medicine_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="69" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_reminder_medicine" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="计划">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="177" as="sourcePoint" />
+            <mxPoint x="685" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_dose_reminder" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="核对">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="285" as="sourcePoint" />
+            <mxPoint x="685" y="177" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_dose_event" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="关联">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="285" as="sourcePoint" />
+            <mxPoint x="405" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_suggestion_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="393" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_feedback_suggestion" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="反馈">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="501" as="sourcePoint" />
+            <mxPoint x="685" y="393" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_conversation_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="609" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_message_conversation" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="消息">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="717" as="sourcePoint" />
+            <mxPoint x="685" y="609" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_notification_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="69" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_pref_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="177" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_export_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="285" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_share_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="393" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_layout_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="501" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_cn_drug_drugbank" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="对照">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="609" as="sourcePoint" />
+            <mxPoint x="965" y="825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_leaflet_cn_drug" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="说明书">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="717" as="sourcePoint" />
+            <mxPoint x="965" y="609" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_drugbank_target" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="靶点">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="825" as="sourcePoint" />
+            <mxPoint x="965" y="933" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_target_interaction" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="参与">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="933" as="sourcePoint" />
+            <mxPoint x="965" y="1041" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_medicine_cn_drug" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="指向">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="69" as="sourcePoint" />
+            <mxPoint x="965" y="609" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_dose_user" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="285" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_share_suggestion" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="摘自">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="393" as="sourcePoint" />
+            <mxPoint x="685" y="393" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NITjRNVjbnkIquafj9fU-1" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="69" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NITjRNVjbnkIquafj9fU-2" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="177" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NITjRNVjbnkIquafj9fU-3" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="285" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NITjRNVjbnkIquafj9fU-4" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#94A3B8;strokeWidth=1.4;endArrow=classic;endSize=5;fontSize=18;fontColor=#475569;labelBackgroundColor=#FFFFFF;" value="归属">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="501" as="sourcePoint" />
+            <mxPoint x="125" y="69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n_user" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#059669;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#065F46;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_user_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="用户" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_profile" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#1E3A8A;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_profile_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="健康档案" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_setting" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#1E3A8A;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_setting_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="用户设置" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_account" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#5B21B6;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_account_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="账号凭据" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_admin" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#5B21B6;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_admin_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="管理员" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_audit" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#334155;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_audit_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="审计日志" vertex="1">
+          <mxGeometry height="58" width="170" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_daily" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#0F766E;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_daily_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="日常记录" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_attach" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#0F766E;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_attach_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="记录附件" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_event" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#0F766E;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_event_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="健康事件" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_checkin" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#0F766E;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_checkin_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="事件签到" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_allergy" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#1E3A8A;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_allergy_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="过敏史" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_condition" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#1E3A8A;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_condition_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="疾病史" vertex="1">
+          <mxGeometry height="58" width="170" x="320" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_medicine" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#059669;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#065F46;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_medicine_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="在服药品" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_reminder" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#059669;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#065F46;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_reminder_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="用药提醒" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_dose" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#059669;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#065F46;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_dose_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="服药记录" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_suggestion" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#5B21B6;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_suggestion_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="建议卡" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_feedback" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#5B21B6;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_feedback_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="建议反馈" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_conversation" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#C2410C;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_conversation_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="对话" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_message" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#C2410C;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="n_message_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="消息" vertex="1">
+          <mxGeometry height="58" width="170" x="600" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="n_notification" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#334155;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_notification_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="通知" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_pref" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#334155;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_pref_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="通知偏好" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_export" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#334155;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_export_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="导出请求" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="n_share" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#334155;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_share_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="分享链接" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="n_layout" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#334155;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_layout_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="布局文档" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="n_cn_drug" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#E11D48;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#BE123C;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_cn_drug_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="中文药品" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="n_leaflet" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#E11D48;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#BE123C;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="n_leaflet_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="说明书" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="n_drugbank" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#E11D48;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#BE123C;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="n_drugbank_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="DrugBank 药物" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="n_target" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#E11D48;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#BE123C;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="904" as="geometry" />
+        </mxCell>
+        <mxCell id="n_target_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="靶点" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="904" as="geometry" />
+        </mxCell>
+        <mxCell id="n_interaction" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFE4E6;strokeColor=#E11D48;strokeWidth=2.5;fontSize=18;fontStyle=1;fontColor=#BE123C;opacity=88;" value="" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="1012" as="geometry" />
+        </mxCell>
+        <mxCell id="n_interaction_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=18;" value="相互作用" vertex="1">
+          <mxGeometry height="58" width="170" x="880" y="1012" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

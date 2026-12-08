@@ -1,0 +1,83 @@
+<mxfile host="Electron" agent="Luminous">
+  <diagram id="事件与发件箱" name="事件与发件箱">
+    <mxGraphModel dx="1486" dy="889" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e0" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1D4ED8;strokeWidth=3;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="295" as="sourcePoint" />
+            <mxPoint x="375" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0D9488;strokeWidth=3;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="564.56" y="295" as="sourcePoint" />
+            <mxPoint x="716" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="sub" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=3;endArrow=classic;exitX=0.462;exitY=1.002;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ev" value="">
+          <mxGeometry relative="1" x="-0.1632" as="geometry">
+            <Array as="points">
+              <mxPoint x="789.2" y="138.1" />
+              <mxPoint x="789.2" y="140" />
+            </Array>
+            <mxPoint x="1010" y="140" as="sourcePoint" />
+            <mxPoint x="858" y="267" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0D9488;strokeWidth=3;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="863" y="295" as="sourcePoint" />
+            <mxPoint x="1026" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=3;endArrow=classic;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1173" y="295" as="sourcePoint" />
+            <mxPoint x="1345" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=3;fontColor=#1E3A8A;" value="&lt;b style=&#39;font-size:19px&#39;&gt;写请求&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56" width="140" x="100" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="tx" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=3;fontColor=#1E3A8A;" value="&lt;b style=&#39;font-size:19px&#39;&gt;写事务 · 聚合&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56" width="189.56" x="375" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="ev" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=4;fontColor=#0F766E;" value="&lt;b style=&#39;font-size:19px&#39;&gt;领域事件表&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56" width="147" x="716" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="out" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=3;fontColor=#0F766E;" value="&lt;b style=&#39;font-size:19px&#39;&gt;发件箱轮询&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56" width="147" x="1026" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="q" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFEDD5;strokeColor=#EA580C;strokeWidth=3;fontColor=#C2410C;" value="&lt;b style=&#39;font-size:19px&#39;&gt;队列任务&lt;/b&gt;" vertex="1">
+          <mxGeometry height="56" width="140" x="1345" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=3;fontColor=#334155;" value="&lt;b style=&#39;font-size:19px&#39;&gt;订阅表&lt;/b&gt;" vertex="1">
+          <mxGeometry height="51" width="140" x="723" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="e0l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#1D4ED8;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#1D4ED8&#39;&gt;同一事务&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="72" x="268" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="e1l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#0D9488;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#0D9488&#39;&gt;提交后追加&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="85" x="591.5" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="e2l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#64748B&#39;&gt;按订阅&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="59" x="761.932" y="196.69" as="geometry" />
+        </mxCell>
+        <mxCell id="e3l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#0D9488;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#0D9488&#39;&gt;轮询&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="46" x="921" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="e4l" parent="1" style="rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#EA580C;strokeWidth=1.6;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:13px;color:#EA580C&#39;&gt;扇出为独立任务&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="111" x="1203.5" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="k1" parent="1" style="rounded=1;arcSize=50;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=1.8;fontColor=#0F766E;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:14px&#39;&gt;事件：可回放、可有多个订阅者&lt;/b&gt;" vertex="1">
+          <mxGeometry height="34" width="560" x="509.5" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="k2" parent="1" style="rounded=1;arcSize=50;fillColor=#FFEDD5;strokeColor=#EA580C;strokeWidth=1.8;fontColor=#C2410C;html=1;align=center;verticalAlign=middle;" value="&lt;b style=&#39;font-size:14px&#39;&gt;任务：恰好一个执行者&lt;/b&gt;" vertex="1">
+          <mxGeometry height="34" width="250" x="1295" y="363" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

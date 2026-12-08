@@ -1,53 +1,90 @@
 # assets
 
-Static images that pages elsewhere reference — screenshots, figures, promo art.
-Nothing here is built; every file is served as committed.
+Static images that pages elsewhere reference — screenshots, diagrams, slides,
+manual figures. Nothing here is built; every file is served as committed.
 
 ## Layout
 
 ```
-<product>/<kind>/<rendition>/<module>/<platform>/<frame>.webp
+<product>/
+├── screenshot/    the app generator's output, <platform>/<module>/
+├── collage/       one image that tells one story
+├── slide/         the roadshow deck, one image per slide
+├── diagram/       drawio diagrams, grouped by theme
+├── manual/        manual figures, one directory per module
+└── ops/           operational captures (monitoring, traces, alerts, …)
 ```
 
-`luminous/screenshots/webp/medicine/phone/` reads as: the Luminous app's
-screenshots, WebP rendition, the medicine module, the phone frame. The path
-names the image; the filename only names the page inside it.
+Most kinds hold a source subtree and a `webp/` subtree with identical paths:
 
-- **module** — the feature the screen belongs to (`today`, `record`, `medicine`,
-  `review`, `mine`, `settings`, `assistant`, …).
-- **platform** — `phone` or `desktop`. The same page at both sizes sits side by
-  side, which is what makes the comparison reviewable.
-- **frame** — no suffix is the first screen, `-scrolled` is the page after a
-  scroll, and `long/` is the whole page.
-- A module's own root screen is `index`.
-
-## Renditions
-
-`png/` (the generator's output) stays out of this repository: it is ~4x the
-weight and serves no page. Only `webp/` is committed, at width 1000 and quality
-80.
-
-Regenerate an added or changed capture with the Luminous tool:
-
-```powershell
-cd ../../Luminous
-$env:SHARP_PATH = 'D:/path/to/sharp'
-dart run tool/to_webp.dart --src outputs/screenshots/png --dst outputs/screenshots/webp
+```
+<kind>/png/<path>.png      the source        (slide uses `jpg/`)
+<kind>/webp/<path>.webp    what pages use
 ```
 
-Then copy `outputs/screenshots/webp/` into `luminous/screenshots/`.
+The source subtree is committed because it is the authored raster and the thing
+`webp/` is derived from; `webp/` is committed because it is what ships.
 
-## Why a separate repository
+The source is PNG *except for `slide/`*, which keeps the deck's native JPEG.
+The rule is "the authored raster is the source", not "the source must be PNG":
+the deck was exported as JPEG and carries no layer or transparency a PNG would
+preserve, so wrapping it in PNG multiplied 36 MB into 185 MB for no gain.
 
-The site and app repositories are checked out on every CI run; image history
-there would be paid for on every clone forever. Here it costs one checkout of
-the images' own repository, and only when someone actually needs the images.
+## diagram
 
-## Rules
+Diagrams are the one kind with a third axis: the `.drawio` source is kept beside
+its render, so the diagram stays editable instead of decaying into a bitmap.
 
-- Paths are permanent. Pages reference these URLs, so moving a file breaks
-  them; add and delete rather than reorganise.
-- Filenames are lowercase kebab-case, with no ordering prefix and no repeated
-  module name.
-- Nothing here is generated at build time, and nothing here is an input to a
-  build. If a file is only useful to a generator, it does not belong here.
+```
+diagram/<theme>/drawio/<name>.drawio    editable source
+diagram/<theme>/png/<name>.png          its render
+diagram/<theme>/webp/<name>.webp        the render, for pages
+```
+
+**drawio-related files live only here.** That means the `.drawio`, its
+`.预览.png` / `.drawio.png` render, and nothing else. No diagram output appears
+under `slide/`, `collage/`, `ops/`, or `manual/`, and `diagram/` contains no
+screenshot. `.svg` is not kept: the source plus a raster render covers both
+"edit it" and "show it".
+
+Themes, and what each holds:
+
+| theme | what it covers |
+| --- | --- |
+| `architecture` | deployable shape: services, layers, topology, orchestration |
+| `data` | schema and graph: ER, dual graph, graph vs chunks |
+| `retrieval` | how an answer is assembled and traced |
+| `delivery` | the surfaces a user sees, and the journey across them |
+| `assistant` | the assistant's orchestration, tools and permissions |
+| `engineering` | contracts, proposals, error taxonomy, reminder delivery |
+| `product` | product boundary, and the defect-to-innovation argument |
+| `ops` | observability and the login/access path |
+
+## Naming
+
+- Lowercase, kebab-case, English. Chinese names exist in the source material but
+  would need percent-encoding in a URL and break shell workflows.
+- The directory expresses the level; the filename only names the thing. A
+  module's own root screen is `index`; a diagram is `system-architecture`, not
+  `architecture-system-architecture`.
+- No numeric prefix for sort order. Slide order is the only place a number is
+  the name, because a slide's position *is* its identity.
+- Paths are permanent. Pages reference these URLs, so a file is added or deleted,
+  never moved.
+
+## Adding material
+
+```
+pnpm install                    # sharp, once
+node tool/import-material.mjs   # copy from the source tree (one-off, idempotent)
+node tool/to-webp.mjs           # derive webp/ from png/
+```
+
+`to-webp.mjs` mirrors every `png/` directory to its sibling `webp/`, at whatever
+depth it sits, so a new theme or module needs no change to the script. It skips
+files whose WebP is already newer than the PNG; `--overwrite` forces a pass and
+`--dry-run` prints the plan.
+
+Encoding is per kind, because the material is not uniform: diagrams are line art
+and keep their pixels at quality 92, while screenshots and slides are capped in
+width and encoded lower — the extra pixels are invisible at display size.

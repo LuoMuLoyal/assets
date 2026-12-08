@@ -1,0 +1,55 @@
+<mxfile host="Electron" agent="Luminous">
+  <diagram id="目录" name="目录">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="card0" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2;fontSize=1;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="430" y="115" width="740" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="badge0" value="01" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1D4ED8;strokeColor=none;fontSize=30;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="470" y="132" width="76" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t0" value="从 RAG 到双图谱" style="text;html=1;align=left;verticalAlign=middle;fontSize=32;fontColor=#0F172A;strokeColor=none;fillColor=none;resizable=0;movable=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="582" y="148" width="548" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="card1" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0D9488;strokeWidth=2;fontSize=1;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="430" y="255" width="740" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="badge1" value="02" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#0D9488;strokeColor=none;fontSize=30;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="470" y="272" width="76" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="记录与图谱的关联" style="text;html=1;align=left;verticalAlign=middle;fontSize=32;fontColor=#0F172A;strokeColor=none;fillColor=none;resizable=0;movable=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="582" y="288" width="548" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="card2" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#059669;strokeWidth=2;fontSize=1;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="430" y="395" width="740" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="badge2" value="03" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#059669;strokeColor=none;fontSize=30;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="470" y="412" width="76" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="架构与工程" style="text;html=1;align=left;verticalAlign=middle;fontSize=32;fontColor=#0F172A;strokeColor=none;fillColor=none;resizable=0;movable=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="582" y="428" width="548" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="card3" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=2;fontSize=1;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="430" y="535" width="740" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="badge3" value="04" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#D97706;strokeColor=none;fontSize=30;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="470" y="552" width="76" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" value="质量、合规与国产化" style="text;html=1;align=left;verticalAlign=middle;fontSize=32;fontColor=#0F172A;strokeColor=none;fillColor=none;resizable=0;movable=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="582" y="568" width="548" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="card4" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=2;fontSize=1;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="430" y="675" width="740" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="badge4" value="05" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#64748B;strokeColor=none;fontSize=30;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="470" y="692" width="76" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" value="团队与收尾" style="text;html=1;align=left;verticalAlign=middle;fontSize=32;fontColor=#0F172A;strokeColor=none;fillColor=none;resizable=0;movable=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="582" y="708" width="548" height="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

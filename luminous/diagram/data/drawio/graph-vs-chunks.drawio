@@ -1,0 +1,82 @@
+<mxfile host="Electron" agent="Luminous">
+  <diagram id="图谱与片段对比" name="图谱与片段对比">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="470" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L0" value="" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="80" y="70" width="700" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="L0p" value="" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="98" y="96" width="64" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L0pt" value="节点" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;fontSize=15;fontStyle=1;fontColor=#475569;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="98" y="96" width="64" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L0t" value="克拉霉素 · CYP3A4 酶 · 多潘立酮 · 血药浓度升高 · QT 间期延长" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;fontSize=16;fontStyle=1;fontColor=#334155;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="172" y="76" width="596" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="L1" value="" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="80" y="186" width="700" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="L1p" value="" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="98" y="212" width="155.5" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L1pt" value="抑制 · 经酶代谢" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;fontSize=15;fontStyle=1;fontColor=#475569;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="98" y="212" width="155.5" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L1t" value="克拉霉素 → CYP3A4　多潘立酮 → CYP3A4" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;fontSize=16;fontStyle=1;fontColor=#334155;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="263.5" y="192" width="504.5" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" value="" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="80" y="302" width="700" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="L2p" value="" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="98" y="328" width="155.5" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L2pt" value="代谢受阻 · 加重" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;fontSize=15;fontStyle=1;fontColor=#475569;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="98" y="328" width="155.5" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L2t" value="CYP3A4 → 血药浓度升高　血药浓度升高 → QT 间期延长" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;fontSize=16;fontStyle=1;fontColor=#334155;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="263.5" y="308" width="504.5" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R0" value="" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="860" y="70" width="700" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="R0p" value="" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="878" y="96" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="R0pt" value="chunk 01" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;fontSize=15;fontStyle=1;fontColor=#475569;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="878" y="96" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="R0t" value="【适应症】用于普通感冒或流行性感冒引起的发热，也用于缓解轻至中度疼痛…" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;fontSize=16;fontStyle=1;fontColor=#334155;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="988" y="76" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R1" value="" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="860" y="186" width="700" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="R1p" value="" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="878" y="212" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="R1pt" value="chunk 02" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;fontSize=15;fontStyle=1;fontColor=#475569;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="878" y="212" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="R1t" value="【禁忌】1.孕妇、哺乳期妇女禁用。2.哮喘、鼻息肉综合征、对阿司匹林…" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;fontSize=16;fontStyle=1;fontColor=#334155;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="988" y="192" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="R2" value="" style="rounded=1;arcSize=12;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="860" y="302" width="700" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="R2p" value="" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fillColor=#F1F5F9;strokeColor=#94A3B8;strokeWidth=2;opacity=88;" vertex="1" parent="1">
+          <mxGeometry x="878" y="328" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="R2pt" value="chunk 03" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;fontSize=15;fontStyle=1;fontColor=#475569;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="878" y="328" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="R2t" value="【药理毒理】本品能抑制前列腺素合成，具有解热、镇痛作用。" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;fontSize=16;fontStyle=1;fontColor=#334155;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="988" y="308" width="560" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
