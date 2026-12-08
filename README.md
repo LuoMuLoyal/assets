@@ -25,7 +25,7 @@ Most kinds hold a source subtree and a `webp/` subtree with identical paths:
 The source subtree is committed because it is the authored raster and the thing
 `webp/` is derived from; `webp/` is committed because it is what ships.
 
-The source is PNG *except for `slide/`*, which keeps the deck's native JPEG.
+The source is PNG *except for `slide/jpg/` and `collage/jpg/`*, which keep the native JPEG.
 The rule is "the authored raster is the source", not "the source must be PNG":
 the deck was exported as JPEG and carries no layer or transparency a PNG would
 preserve, so wrapping it in PNG multiplied 36 MB into 185 MB for no gain.
@@ -59,6 +59,16 @@ Themes, and what each holds:
 | `engineering` | contracts, proposals, error taxonomy, reminder delivery |
 | `product` | product boundary, and the defect-to-innovation argument |
 | `ops` | observability and the login/access path |
+
+## og
+
+`luminous/og/og.png` is the site's social preview card (1200x630). It is the
+one image here with no `webp/` sibling: every card crawler reads PNG or JPEG
+and none of them accept WebP, so the PNG *is* the delivered file rather than a
+source for one.
+
+The site references it by jsDelivr URL like every other file here; there is no
+copy in the site repository.
 
 ## Naming
 

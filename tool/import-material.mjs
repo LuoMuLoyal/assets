@@ -109,7 +109,7 @@ function drawioOf(name) {
 
 const COLLAGE_INTRO = [1, 2, 3].map((i) => ({
   from: `${SOURCE}/作品简介图/Luminous作品简介图${i}.jpg`,
-  to: `collage/png/intro-${String(i).padStart(2, '0')}.png`,
+  to: `collage/jpg/intro-${String(i).padStart(2, '0')}.jpg`,
 }))
 
 const COLLAGE_DOCS = {
