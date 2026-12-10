@@ -34,6 +34,9 @@ const PROFILES = {
   collage: { maxWidth: 1600, quality: 84, note: 'collage' },
   ops: { maxWidth: 1600, quality: 84, note: 'ops capture' },
   manual: { maxWidth: 1600, quality: 84, note: 'manual figure' },
+  // Devlog screen recordings of past builds: 1080x2400 phone captures, kept at
+  // native width because the text is the content and readers zoom in to read it.
+  history: { maxWidth: 1080, quality: 82, note: 'devlog capture' },
 }
 
 const DEFAULT_PROFILE = { maxWidth: 1600, quality: 84, note: 'default' }

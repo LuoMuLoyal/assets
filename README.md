@@ -12,6 +12,7 @@ manual figures. Nothing here is built; every file is served as committed.
 ├── slide/         the roadshow deck, one image per slide
 ├── diagram/       drawio diagrams, grouped by theme
 ├── manual/        manual figures, one directory per module
+├── history/       how the app looked at each stage (devlog material)
 └── ops/           operational captures (monitoring, traces, alerts, …)
 ```
 
@@ -69,6 +70,37 @@ source for one.
 
 The site references it by jsDelivr URL like every other file here; there is no
 copy in the site repository.
+
+## history
+
+How the app looked at each stage, for the devlog on the site. Unlike `screenshots/`
+— which the app's own generator exports per module and always reflects the current
+build — this is a frozen record: the directories are **eras**, not modules, and a
+file is added or deleted, never moved.
+
+```
+history/<era>/jpg/<screen>.jpg      the phone capture as taken
+history/<era>/webp/<screen>.webp    what the page shows
+```
+
+Eras, in the order they happened:
+
+| era | when | what it is |
+| --- | --- | --- |
+| `predecessor` | 2025-12 – 2026-01 | the uni-app + Vue 3 HealthAssistant, before any repository existed |
+| `first-flutter` | 2026-03 | the rewrite in Flutter, torn down and restarted more than once |
+| `getx` | 2026-04 – 2026-05 | GetX state, cache, i18n, the AI 解读 panel and the OCR result list |
+
+The date is not in the path or the filename because an era is already a date range;
+`history/getx/home.webp` reads as "the home screen of the GetX era", which is the
+only thing a reader asks of it. Screens that repeat across eras (`home`, `mine`)
+collide in neither path nor meaning.
+
+The sources are native phone JPEGs at 1080x2400, so they live under `jpg/` rather
+than `png/` — same rule as `slide/` and `collage/`, the authored raster is the
+source. `history` has its own `to-webp` profile (native 1080 width, quality 82)
+because the text in a phone screenshot is the content, and the shared default
+would stretch 1080 up to 1600 for nothing.
 
 ## Naming
 
